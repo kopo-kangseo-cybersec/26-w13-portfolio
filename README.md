@@ -9,9 +9,11 @@
 
 ## 배포 링크
 
-- GitHub Pages 배포 URL: 
+- GitHub Pages 배포 URL: https://leetaewon.github.io/26-w13-portfolio/
 
 ## Modern Web Guidance 활용
+
+- 참고 가이드: `card`, `responsive-design` — 카드 그리드를 미디어 쿼리 대신 auto-fill 그리드와 컨테이너 쿼리로 구성했습니다.
 
 <!--
 1. AI가 참고한 가이드 이름(id)을 1개 이상 적어 주세요. (예: css/fluid-scaling)
@@ -26,6 +28,8 @@
 -->
 
 ## 한 학기 회고
+
+(드라이런 테스트용) 4주차에는 Gemini 코드를 복사해 붙였지만, 지금은 Antigravity에 기획을 맡기고 결과를 읽고 고치는 방식으로 일합니다.
 
 <!--
 1. 가장 기억에 남는 결과물은 무엇이고, 왜 그런가요?
