@@ -8,16 +8,16 @@
 // - image:   public/screenshots/ 에 넣은 스크린샷 파일 이름 (예: 'w04-calculator.png')
 
 export const profile = {
-  name: '',      // 이름 (또는 닉네임)
-  intro: '',     // 한 줄 소개
-  github: '',    // https://github.com/<내아이디>
+  name: '이의열',      // 이름 (또는 닉네임)
+  intro: '한학기 포트폴리오 입니다.',     // 한 줄 소개
+  github: 'https://github.com/leey102',    // https://github.com/<내아이디>
 }
 
 export const projects = [
   {
     week: 4, title: '계산기', repo: '26-w04-calculator',
     tools: ['Gemini', 'GitHub Pages'],
-    url: '', code: '', summary: '', learned: '', image: '',
+    url: 'https://leey102.github.io/26-w04-calculator', code: 'https://github.com/leey102/26-w04-calculator', summary: '계산기', learned: '코드 구상할필요 없이 설명한줄로 구현할수 있다는것이 신기했습니다.', image: 'public/screenshots/w04-calculator.png',
   },
   {
     week: 4, title: '반응형 프로필 카드', repo: '26-w04-profilecard',
