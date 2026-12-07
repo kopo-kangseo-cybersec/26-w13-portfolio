@@ -9,7 +9,7 @@
 
 export const profile = {
   name: '최시은',
-  intro: '보안 엔지니어를 목표로 하는 사이버보안과 학생, AI와 함께 만들고 직접 검증합니다',
+  intro: '만드는 법을 알아야 지킬 수 있다고 믿는 예비 보안 엔지니어',
   github: 'https://github.com/mojodori',
 }
 
