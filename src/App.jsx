@@ -172,6 +172,11 @@ function App() {
 
                   <div className="card-content">
                     <p className="card-summary">{project.summary}</p>
+                    {project.learned && (
+                      <p className="card-learned">
+                        <strong>배운 점</strong> {project.learned}
+                      </p>
+                    )}
                     {project.tools?.length > 0 && (
                       <ul className="tool-list" role="list" aria-label={`${project.title} 사용 도구`}>
                         {project.tools.map((tool) => (
@@ -184,7 +189,7 @@ function App() {
                   </div>
 
                   <footer className="card-footer">
-                    {project.url && (
+                    {project.url ? (
                       <a
                         href={project.url}
                         target="_blank"
@@ -193,6 +198,8 @@ function App() {
                       >
                         배포 사이트<span className="visually-hidden"> ({project.title})</span>
                       </a>
+                    ) : (
+                      <span className="card-action card-action--pending">준비 중</span>
                     )}
                     {project.code && (
                       <a
@@ -293,7 +300,7 @@ function App() {
             </div>
 
             <footer className="dialog-footer">
-              {selectedProject.url && (
+              {selectedProject.url ? (
                 <a
                   href={selectedProject.url}
                   target="_blank"
@@ -302,6 +309,8 @@ function App() {
                 >
                   배포 사이트 열기
                 </a>
+              ) : (
+                <span className="card-action card-action--pending">배포 준비 중</span>
               )}
               {selectedProject.code && (
                 <a

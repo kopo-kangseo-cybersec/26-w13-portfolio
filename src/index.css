@@ -465,6 +465,24 @@ code {
   text-wrap: pretty;
 }
 
+.card-learned {
+  margin: 0;
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.5rem;
+  background-color: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: 0.84375rem;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.card-learned strong {
+  color: var(--accent);
+  font-weight: 700;
+  margin-inline-end: 0.35rem;
+}
+
 .tool-list {
   list-style: none;
   margin: 0;
@@ -526,6 +544,13 @@ code {
 .card-action--primary:hover {
   filter: brightness(1.08);
   color: var(--accent-contrast);
+}
+
+.card-action--pending {
+  border-style: dashed;
+  border-color: var(--border-strong);
+  background-color: var(--bg-subtle);
+  color: var(--text-muted);
 }
 
 .card-hint {
