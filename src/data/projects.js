@@ -26,7 +26,7 @@ export const projects = [
   {
     week: 4, title: '반응형 프로필 카드', repo: '26-w04-profilecard',
     tools: ['Gemini', 'GitHub Pages'],
-    url: '',
+    url: 'https://yyoojjoo.github.io/26-w04-profilecard/',
     code: 'https://github.com/yyoojjoo/26-w04-profilecard',
     summary: '프로필 사진, 소개 문구, GitHub 링크와 다크 모드 전환을 담은 개인 프로필 카드',
     learned: 'AI가 만든 결과물을 여러 단계로 직접 수정하며 다크 모드 전환과 개인화 커스터마이징 방법을 익혔습니다.',

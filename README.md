@@ -30,10 +30,10 @@
 
 11개 결과물의 GitHub 저장소와 배포 링크를 하나씩 접속해 점검했습니다.
 
-- **정상 접속 확인 (10개)**: `26-w04-calculator`, `26-w05-web-inline`, `26-w05-web-plan`, `26-w06-apple`, `26-w06-minesweeper`, `26-w08-todo`, `26-w09-diary`, `26-w10-weather`, `26-w11-mobile-otp`, `26-w12-password`의 GitHub Pages(`https://yyoojjoo.github.io/<repo>/`) 주소가 모두 HTTP 200으로 정상 열리는 것을 확인했습니다.
-- **조치 및 확인이 필요한 항목 (2건)**:
-  - **4주차 반응형 프로필 카드 (`26-w04-profilecard`)**: 로컬 폴더에는 `index.html`, `style.css`, `script.js`가 구현되어 있으나 아직 원격 저장소 푸시 및 GitHub Pages 설정이 완료되지 않아 배포 URL 접속 시 404가 발생했습니다. 기준에 따라 `projects.js`의 `url`을 비워 두고 화면에는 **"배포 준비 중"**으로 표시했으며, 로컬 실행 화면 스크린샷과 저장소 링크를 함께 연결했습니다.
-  - **9주차 감정 일기 (`26-w09-diary`)**: 기존에 제출했던 Netlify 주소가 HTTP 401을 반환해 정상 접속되는 GitHub Pages 배포 주소(`https://yyoojjoo.github.io/26-w09-diary/`)로 연결했습니다. 화면 실행 시 Supabase 목록 조회에서 `TypeError: Failed to fetch`가 표시되어, Supabase 무료 프로젝트 일시정지(Paused) 여부를 대시보드에서 확인·복구할 예정입니다.
+- **전체 결과물 접속 확인 (11개 모두 배포 완료)**: `26-w04-calculator`부터 `26-w12-password`까지 11개 결과물 모두 GitHub Pages(`https://yyoojjoo.github.io/<repo>/`)에서 HTTP 200으로 정상 열리는 것을 확인했습니다.
+- **점검 및 조치 내역**:
+  - **4주차 반응형 프로필 카드 (`26-w04-profilecard`)**: 초기 점검 시 로컬에만 파일이 있고 원격 `gh-pages` 브랜치가 올라가지 않아 404가 발생했으나, 구현 파일을 커밋·푸시하고 GitHub Pages 브랜치를 설정해 `https://yyoojjoo.github.io/26-w04-profilecard/`가 정상 접속되도록 해결한 뒤 `projects.js`에 연결했습니다.
+  - **9주차 감정 일기 (`26-w09-diary`)**: 기존 Netlify 주소가 HTTP 401을 반환해 정상 접속되는 GitHub Pages 배포 주소(`https://yyoojjoo.github.io/26-w09-diary/`)로 연결했고, 화면 실행 시 Supabase 목록 조회에서 `TypeError: Failed to fetch`가 발생해 Supabase 대시보드에서 일시정지(Paused) 상태였던 프로젝트를 **Restore** 처리했습니다.
 
 ## 한 학기 회고
 
