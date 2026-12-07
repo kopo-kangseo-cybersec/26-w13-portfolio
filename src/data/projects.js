@@ -8,9 +8,9 @@
 // - image:   public/screenshots/ 에 넣은 스크린샷 파일 이름 (예: 'w04-calculator.png')
 
 export const profile = {
-  name: '',      // 이름 (또는 닉네임)
-  intro: '',     // 한 줄 소개
-  github: '',    // https://github.com/<내아이디>
+  name: '박세정',      // 이름 (또는 닉네임)
+  intro: '웹 컨텐츠 포트폴리오',     // 한 줄 소개
+  github: 'https://github.com/parksj1999',    // https://github.com/<내아이디>
 }
 
 export const projects = [
