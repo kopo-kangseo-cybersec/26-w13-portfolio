@@ -133,14 +133,14 @@ export const projects = [
       "Supabase",
       "RLS"
     ],
-    "url": "",
+    "url": "https://26-w09-diary-sj.netlify.app/",
     "code": "https://github.com/oska0706/26-w09-diary",
     "summary": "Supabase 테이블·권한·RLS부터 정의한 일기장.",
     "learned": "공개 키를 숨기는 것보다 DB 권한과 RLS 정책이 데이터 보호의 경계임을 확인했습니다.",
     "image": "w09-diary.jpg",
     "category": "데이터·보안",
     "pr": "https://github.com/kopo-kangseo-cybersec/26-w09-diary/pull/24",
-    "note": "DB 연결 복구 점검 중입니다. 2026-11-30에는 두 배포 간 CRUD를 검증했으며, 실제 스마트폰 검증은 남아 있습니다."
+    "note": "2026-12-09 Supabase 일시중지에서 복구하고 두 배포 간 저장·조회, 감정 필터와 테스트 기록 삭제를 확인했습니다. 실제 스마트폰 검증은 남아 있습니다."
   },
   {
     "week": 10,
@@ -197,3 +197,4 @@ export const projects = [
     "note": ""
   }
 ]
+
