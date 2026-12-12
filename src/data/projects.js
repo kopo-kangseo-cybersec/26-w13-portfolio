@@ -84,7 +84,7 @@ export const projects = [
     code: 'https://github.com/TheModernAlamo/w9-diary',
     summary: 'React와 Supabase 연동을 목표로 Fork한 감정 일기 웹앱 (배포 준비 중)',
     learned: '클라우드 DB(Supabase) 연동 시 환경변수(.env) 관리와 RLS 보안 정책의 필요성을 확인했다',
-    image: '',
+    image: 'w09-diary.png',
   },
   {
     week: 10, title: '날씨·미세먼지 대시보드', repo: 'w10-weather',
